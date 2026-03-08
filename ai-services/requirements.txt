@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+groq
+python-dotenv
+httpx
+pydantic
+numpy
+
+ultralytics
+opencv-python
